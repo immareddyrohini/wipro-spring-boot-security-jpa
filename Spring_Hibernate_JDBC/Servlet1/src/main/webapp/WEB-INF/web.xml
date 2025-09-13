@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+   <display-name>Learning JSP</display-name>
+   <welcome-file-list>
+      <welcome-file>product.html</welcome-file>
+   </welcome-file-list>
+   
+   <!--  register the servlet  -->
+   <servlet>
+   <servlet-name>ProductRequest</servlet-name>
+   <servlet-class>com.gl.servlet.ProductServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+         <servlet-name>ProductRequest</servlet-name>
+         <url-pattern>/product-read</url-pattern>
+   </servlet-mapping>
+   
+   <servlet>
+   <servlet-name>ProductList</servlet-name>
+   <servlet-class>com.gl.servlet.ProductViewServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+         <servlet-name>ProductList</servlet-name>
+         <url-pattern>/product-list</url-pattern>
+   </servlet-mapping>
+   
+  
+  <servlet>
+   <servlet-name>ProductDelete</servlet-name>
+   <servlet-class>com.gl.servlet.ProductDeleteServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+         <servlet-name>ProductDelete</servlet-name>
+         <url-pattern>/delete-product</url-pattern>
+   </servlet-mapping>
+   
+   <servlet>
+   <servlet-name>ProductEdit</servlet-name>
+   <servlet-class>com.gl.servlet.ProductEditServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+         <servlet-name>ProductEdit</servlet-name>
+         <url-pattern>/product-edit</url-pattern>
+   </servlet-mapping>
+   
+   <servlet>
+   <servlet-name>ProductUpdate</servlet-name>
+   <servlet-class>com.gl.servlet.ProductUpdateServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+         <servlet-name>ProductUpdate</servlet-name>
+         <url-pattern>/product-update</url-pattern>
+   </servlet-mapping>
+ 
+   
+</web-app>
+ 
+ 
+ 

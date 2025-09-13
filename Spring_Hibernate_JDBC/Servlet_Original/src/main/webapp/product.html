@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Product details</title>
+</head>
+<body>
+<h2>Enter the Product Details</h2>
+<form action="product-read" method="GET">
+  <div>
+  <label>Name</label>
+  <input type="text" name="name" required/>
+  </div>
+  
+  <div>
+  <label>Price</label>
+  <input type="number" name="price" required/>
+  </div>
+  
+  <div>
+  <label>Discount Amount</label>
+  <input type="number" name="discount" required/>
+  </div>
+  
+  <div>
+  <label>Unit</label>
+  <input type="number" name="unit" required/>
+  </div>
+  
+  <div>
+  <button type="submit">Submit</button>
+  </div>
+  <div>
+  <a href="productList.jsp">productList</a>
+  </div>
+</form>
+</body>
+</html>
